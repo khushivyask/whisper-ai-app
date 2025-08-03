@@ -1,0 +1,16 @@
+{
+  "name": "Whisper Voice Assistant",
+  "short_name": "WhisperAI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "description": "Offline voice assistant using Whisper, GPT and TTS",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    }
+  ]
+}
